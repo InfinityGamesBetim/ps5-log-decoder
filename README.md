@@ -1,5 +1,14 @@
 # PS5 Log Decoder
 
+> 🏆 **O primeiro software do mundo a decodificar o log do QA do PS5.**
+> Fomos os **pioneiros**: desenvolvido por **Felipe Calmon** (InfinityGames), ele
+> traduz o log de diagnóstico (Diag/EMC) em um laudo com a peça suspeita.
+>
+> **English:** the world's first PS5 QA log decoder software, by Felipe Calmon.
+>
+> **Español:** el primer software del mundo que decodifica el log de QA de la PS5,
+> por Felipe Calmon.
+
 Ferramenta de bancada que lê o log de diagnóstico do PlayStation 5 e traduz, em
 português, o que ele está dizendo — transformando as linhas técnicas do Diag/EMC
 em um laudo direto: **o que falhou, qual peça é suspeita e o próximo passo.**
