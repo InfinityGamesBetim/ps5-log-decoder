@@ -4,6 +4,8 @@
 > Fomos os **pioneiros**: desenvolvido por **Felipe Calmon** (InfinityGames), ele
 > traduz o log de diagnóstico (Diag/EMC) em um laudo com a peça suspeita.
 >
+> ▶️ **[Veja o vídeo da TXD Games sobre o software](https://www.youtube.com/watch?v=ExMWAbm6oIw)**
+>
 > **English:** the world's first PS5 QA log decoder software, by Felipe Calmon.
 >
 > **Español:** el primer software del mundo que decodifica el log de QA de la PS5,
